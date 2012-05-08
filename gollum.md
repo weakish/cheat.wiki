@@ -20,8 +20,10 @@ Markup
 
 Image options inclueding: `alt=`, `align=left|center|right`, `float`, `width=``, `height=`(in ex or em).
 
-    '[[escape]]
-    ```lang
-    syntax highilight
     ```
-    \[ block-style latex \] \( inline latex \)
+      '[[escape]]
+      ```lang
+      syntax highilight
+      ```
+      \[ block-style latex \] \( inline latex \)
+    ```
