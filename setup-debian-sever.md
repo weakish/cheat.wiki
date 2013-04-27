@@ -4,7 +4,7 @@ Basic
 - configure locales `cheat locales`
 - slice system `cheat slice-debian`
 - configure public key auth for ssh `cheat ssh-pubkey`
-- change mirror in source list to 'http://http.debian.net'
+- change mirror in source list to a fast mirror
 - security update `apt-get update && apt-get upgrade`
 - configure hostname `cheat hostname`
 
