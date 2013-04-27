@@ -37,6 +37,6 @@ configure su/sudo.
 
 After modifying /etc/ssh/sshd_config, we need to reload the configuration file with:
 
-    service reload ssh
+    service ssh reload
 
 Then attempt a new ssh connection without breaking the previous one. Therefore, if we made some mistake in sshd_config, we can rollback to the original version.
