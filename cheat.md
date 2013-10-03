@@ -1,4 +1,4 @@
-View a cheatsheet:
+View a cheatsheet (if the cheatsheet doesn't exist, will create a new sheet):
 
     cheat cheat
 
