@@ -1,0 +1,2 @@
+- When moving file to the #onedrive folder (through onedrive app or file explore), you are removing them from the PC and add them to onedrive online storage.
+- You can set auto sync of you Documents folder.
