@@ -1,5 +1,6 @@
-combine both mkdir and cd in a single command
- 
+Combine both mkdir and cd in a single command.
+
+Bash: 
 
 ```bash
 function mcd {
@@ -7,6 +8,8 @@ mkdir -p "$@" && cd $_
 }
 ``` 
 Save it to ~/.bashrc.
+
+Fish:
 
 ```fish
 function mcd
