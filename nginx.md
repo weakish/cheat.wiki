@@ -15,4 +15,4 @@ server {
 ```
 
 In Ubuntu/Debian, for satic website, you don't need to do any configuration.
-Just put the static files under `/var/www/html/`.
+Just put the static files under `/usr/share/nginx/html/`.
