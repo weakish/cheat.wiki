@@ -6,7 +6,7 @@ Nuitka can pack your python scripts into an exectuable binary:
 
 The following command build a standalone exectuable via clang:
 
-nuitka --standalone --improved --clang /path/to/your.py
+    nuitka --standalone --improved --clang /path/to/your.py
 
 You can find the exectuable `your.exe` under `your.dist` in the current
 directory.
