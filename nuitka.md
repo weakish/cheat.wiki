@@ -2,7 +2,7 @@
 
 1. Users don't need to have python installed, just download and run a
    single binary.
-2. Compiled C++ exectuable runs faster (~2.8x) than Python.
+2. Compiled C++ exectuable runs faster (up to 2.8x) than Python.
 
 The following command build a standalone exectuable via clang:
 
