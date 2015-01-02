@@ -25,4 +25,4 @@ mount option; simply apply `chattr +c` to the file or directory.
 
 ## Displaying used/free space
 
-    ; btrfs filesystem df DIR
+    # btrfs filesystem df DIR
