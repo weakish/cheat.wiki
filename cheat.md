@@ -19,3 +19,5 @@ Search cheat:
     cheat-grep cheat
 
 (`cheat-grep` can eat anything eatable by `git-grep`.)
+
+Cheatsheets repository: $CHEAT_REPO
