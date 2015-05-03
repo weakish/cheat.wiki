@@ -2,6 +2,7 @@
 - simple
 - Deploy via local, ssh, vlad, etc.
 - Locally managed. Only need ssh on target machine.
+  (It uses ruby to organize and send shell commands to remote machine.)
 
 ```ruby
 package :postgres, :provides => :database do

@@ -14,6 +14,10 @@ Synchronize cheatsheets:
 
     cheat-up
 
+It will synchronize cheatsheets repository to git remote origin.
+It will also synchronize with Evernote/YinxiangBiji if `gnsync`
+is available (provided by [geeknote](http://www.geeknote.me/)).
+
 Search cheat:
 
     cheat-grep cheat

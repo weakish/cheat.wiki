@@ -20,6 +20,6 @@ Show branches:
 
     hg bookmarks
 
-Rebase \B to A:
+Rebase B to A:
 
     hg rebase -d A -S B

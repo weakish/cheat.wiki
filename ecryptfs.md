@@ -28,6 +28,28 @@ Why not full-disk encryption?
   applications.
 - Full-disk encryption does not protect you against boot sector attacks.
   The boot sector must remain unencrypted. If you store it on the disk,
-  then anyone who gains physical access to your computer can attack it.
-  If you store it on a thumb drive, you need to always take it with you
-  or at least put it in a different place of your machine.
+  then anyone who gains physical access to your computer can attack it,
+  just as anyone who gains physical access to your computer can attack
+  your os when your are using ecryptfs based encryption. So full-dick
+  encryption does not provide additional security under this condition.
+  If you store boot sector  on a thumb drive, you need to always take it
+  with you or at least put it in a different place of your machine.
+- Full-disk encryption does not protect you against cold boot attack either.
+
+----
+
+## Performance
+
+Performance suffers in eCryptfs as a result of the stacked nature of the
+filesystem. Imagine a system running eCryptfs over ext4 now; if a process wants
+to read a page from an encrypted file, eCryptfs must first instruct ext4 to
+read that page into the page cache. It then decrypts the data — into another
+page-cache page. The extra copies of the data can consume a lot of memory and
+slow things down unnecessarily. 
+
+Putting encryption support directly into ext4 can eliminate much of that waste.
+
+[Patches of ext4 crypto have already checked in Android AOSP branch](http://article.gmane.org/gmane.comp.file-systems.ext4/48206) and linux-next.
+We need to wait it into mainline kernel.
+
+Ref: http://lwn.net/Articles/639427/
